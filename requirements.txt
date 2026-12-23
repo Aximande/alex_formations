@@ -67,7 +67,7 @@ tiktoken==0.5.2
 toml==0.10.2
 toolz==0.12.0
 tornado==6.4
-tqdm==4.66.1
+tqdm==4.66.3
 typing-inspect==0.9.0
 typing_extensions==4.9.0
 tzdata==2023.4
